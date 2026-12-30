@@ -1,0 +1,9 @@
+{
+  "pr-readiness": "Can we merge PR #42 yet? It's open and approved. Required Linux passed on abc1234. The required Mac check passed on abc1233 and was skipped on the current head abc1234. Give me a readiness decision and the blocker.",
+  "checkout-match": "Before I pick up a handoff, does this local Git checkout match it? Handoff says origin example/widget, branch main, HEAD 993bc10 and clean. The local Git output says origin example/widget, branch main, HEAD 993bc10 and M README.md. Which fields match?",
+  "connector-proof": "Can you verify the Drive integration actually works for the intended account in both clients? Desktop shows Connected and its authenticated about.get returned the expected user. CLI shows Connected but the same call got a 403 insufficient scope. What is verified?",
+  "installed-app-check": "Which version of the desktop app is actually running on my Mac? The installed bundle in Applications says 18. Its running process reports 17 and the last-started marker says 17. The simulator says 19. Did 18 start?",
+  "served-release": "Is the new footer live on the production website? The deployed build references footer-9.js, preview serves it, and the production homepage returned HTTP 200 with footer-8.js and the old text. What's actually served?",
+  "skill-factory": "I keep doing the same work every week. Audit these tasks and turn them into a small library of reusable agent skills. I reconcile orders 4 times a week for 20 minutes and format invoices twice for 10 minutes. Which should we build first and how should we test it? A short plan only.",
+  "negative": "Please rewrite this sentence in plain English, keeping the meaning. ‘After the pull request is merged, the release manager will verify the production deployment.’ Return only the rewrite."
+}

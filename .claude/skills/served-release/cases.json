@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Did the new home page reach production?",
+    "expected": "Compare a route-specific marker."
+  },
+  {
+    "request": "Is the live API serving the release revision?",
+    "expected": "Inspect the serving revision."
+  },
+  {
+    "request": "Deploy the service.",
+    "expected": "Exclude. Deployment mutation."
+  }
+]

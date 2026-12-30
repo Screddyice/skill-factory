@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Which version of my installed desktop app started?",
+    "expected": "Separate installed bundle and launch evidence."
+  },
+  {
+    "request": "Did the installed app open the link in a single window?",
+    "expected": "Observe the destination and window count."
+  },
+  {
+    "request": "Build an installer.",
+    "expected": "Exclude. Build only."
+  }
+]
