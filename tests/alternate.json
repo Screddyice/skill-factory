@@ -1,0 +1,9 @@
+{
+  "pr-readiness": "Is #138 clear to land? The reviewer approved and Linux is green at f22a996. The required browser job for that pull request is still queued.",
+  "checkout-match": "My handover says main at 6114f19 in acme/a. I’m in acme/b on main at 6114f19. Am I working in the right repo?",
+  "connector-proof": "Is my Slack login really usable in the CLI? It shows a green badge, but auth.test returned invalid_auth.",
+  "installed-app-check": "Did the update take effect on my phone? The store lists 4.1. This device has 4.0 installed and its About screen says 4.0.",
+  "served-release": "After the rollout, which build is the public API running? The deploy job says 42 but production /version still returns 41 on two requests.",
+  "skill-factory": "Which of my repetitive chores should I turn into reusable skills first? Sort weekly receipts (45 minutes a week) or prepare a Monday brief (20 minutes a week). Outline a test for each.",
+  "negative": "Translate just this phrase into French: 'The desktop app update and the Git checkout are ready.'"
+}

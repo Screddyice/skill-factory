@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Turn my weekly work into a library.",
+    "expected": "Audit, rank and test the requested workflows."
+  },
+  {
+    "request": "Correct the skipped-check rule in our library.",
+    "expected": "Show the proposed diff and wait."
+  },
+  {
+    "request": "Fix this unrelated Python error.",
+    "expected": "Exclude. One-off coding."
+  }
+]

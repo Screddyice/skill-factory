@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.proposals/
+.env
+.env.*
+.venv/
+.ruff_cache/
+*.sqlite3*
+exclusions.json
+.local/

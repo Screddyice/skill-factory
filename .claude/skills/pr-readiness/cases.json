@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Did the latest PR head pass CI?",
+    "expected": "List checks on the current head."
+  },
+  {
+    "request": "Can we merge #42 if its native job was skipped?",
+    "expected": "Do not count skipped as passing."
+  },
+  {
+    "request": "Review the patch for bugs.",
+    "expected": "Exclude. Code review."
+  }
+]

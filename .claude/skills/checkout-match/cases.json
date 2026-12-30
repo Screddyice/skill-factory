@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Compare my local branch with the transfer.",
+    "expected": "Report commit, origin, branch and dirty state."
+  },
+  {
+    "request": "Am I in the fork the handoff named?",
+    "expected": "Compare owner and remote."
+  },
+  {
+    "request": "Create a branch.",
+    "expected": "Exclude. Mutation."
+  }
+]

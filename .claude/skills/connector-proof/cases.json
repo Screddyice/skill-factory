@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Does the CLI login work for this account?",
+    "expected": "Read protected identity in that client."
+  },
+  {
+    "request": "Can both clients still access my files after renewal?",
+    "expected": "Check each client after expiry."
+  },
+  {
+    "request": "Is the public landing page reachable?",
+    "expected": "Exclude. No protected access."
+  }
+]
